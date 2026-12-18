@@ -1,6 +1,6 @@
 - insert:
-    - id: a2a
-      name: '@shikanime-x/dsh-a2a'
+    - name: "@shikanime-x/dsh-a2a"
+      id: a2a
       config:
         peers:
           - name: automata

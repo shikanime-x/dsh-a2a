@@ -2,16 +2,7 @@
   "name": "@shikanime-x/dsh-a2a",
   "version": "0.1.0",
   "private": true,
-  "type": "module",
-  "main": "./index.js",
-  "scripts": {
-    "test": "node test.mjs"
-  },
-  "exports": {
-    ".": "./index.js",
-    "./locale/*.json": "./locale/*.json",
-    "./icon": "./icon.svg"
-  },
+  "license": "Apache-2.0",
   "files": [
     "index.js",
     "protocol.js",
@@ -21,6 +12,16 @@
     "docs",
     "icon.svg"
   ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
   "engines": {
     "dsh": "^0.3.0-rc.4"
   },
@@ -28,6 +29,5 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
-  },
-  "license": "MIT"
+  }
 }

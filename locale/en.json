@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "A2A gateway",
     "description": "Calls remote A2A peer agents (default: the automata Hermes node) from agent tools: send tasks, continue threads, and discover peer skills.",
-    "detail": "docs/DETAIL.md"
+    "detail": "docs/DETAIL.md",
+    "title": "A2A gateway"
   }
 }
