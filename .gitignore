@@ -1,0 +1,5 @@
+node_modules/
+.direnv/
+.devenv/
+.pre-commit-config.yaml
+pnpm-lock.yaml.bak
